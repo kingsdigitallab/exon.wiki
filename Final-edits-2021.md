@@ -33,6 +33,8 @@ Some sources can only be updated once others have been imported and propagated i
 
 # Sources
 
+Description of the sources featured in the diagram:
+
 1. the exon_master and exon_reference_system in the MS Access database maintained by CL & SB.
 2. the MS Word document for the Latin text
 3. the MS Word document for the English translation
