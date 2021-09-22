@@ -44,6 +44,7 @@ Description of the sources featured in the diagram:
 7. the mapping between Ellis page numbers and Exon foliation (used to synchronise those images in the Text Viewer)
 8. the CSV file with the Table of Content
 9. the list of hundreds and their folio/entry range 
+
 ?. I'm not sure from which data the collations were produced but presumably the process should be identical once all previous sources have been updated
 
 # Bugs
