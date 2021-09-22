@@ -29,7 +29,7 @@ The Codicological description can now accept sub-quires such as '10A' or '10B', 
 
 On the diagram, the number assigned to each source is indicative of the order in which they should be preferably changed.
 
-Some sources can only be updated once others have been imported and propagated into the database. For instance the Text Annotation (S6, see below)
+Some sources can only be updated once others have been imported and propagated into the database. For instance the Text Annotation (S6, see below) can only be done when the new text has been imported and the folio numbers have been assigned to the images.
 
 # Sources
 
