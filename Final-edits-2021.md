@@ -23,7 +23,26 @@ Suggested process:
 
 # Particular guidelines
 
-...
+The Text Viewer has been improved to show bis or b folios in the expected order ('64 bis r' and '64br' are two accepted forms).
+
+The Codicological description can now accept sub-quires such as '10A' or '10B', the change has to be done in S5 (i.e. edit the quire number already marked up in the Codicological descriptions).
+
+On the diagram, the number assigned to each source is indicative of the order in which they should be preferably changed.
+
+Some sources can only be updated once others have been imported and propagated into the database. For instance the Text Annotation (S6, see below)
+
+# Sources
+
+1. the exon_master and exon_reference_system in the MS Access database maintained by CL & SB.
+2. the MS Word document for the Latin text
+3. the MS Word document for the English translation
+4. the Hand descriptions in the admin interface
+5. the Codicological descriptions in the Text Viewer/Editor (let KDL know if you need help changing the folio number as it can be a bit fiddly)
+6. the entry annotations of the manuscript folio images. These are the 'boxes' linking the entries in the texts to their appearance in the manuscript
+7. the mapping between Ellis page numbers and Exon foliation (used to synchronise those images in the Text Viewer)
+8. the CSV file with the Table of Content
+9. the list of hundreds and their folio/entry range 
+?. I'm not sure from which data the collations were produced but presumably the process should be identical once all previous sources have been updated
 
 # Bugs
 
