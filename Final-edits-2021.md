@@ -1,6 +1,10 @@
 # General guidelines
 
-...
+## Data flow
+
+The following diagram introduces the flow of content from sources provided or edited by the researchers to their internal representation in the project database and their public display on the web site. The flow, as indicated by the arrows, goes upward. The sources are highlighted in blue and given a unique number (e.g. S1 is for exon_master & exon_reference_system tables in the MS Access database). The import/propagation methods are highlighted in green next to the relevant arrows. The diagram is organised as a stack of layers associated to the location of the content. Each layer is labelled on the left (highlighted in grey): bottom layers are external sources, middle layers are the internal database and the top layers are public web outputs.
+
+![Exon data flow diagram](https://raw.githubusercontent.com/kingsdigitallab/exon/main/doc/images/exon-data-flow.svg)
 
 # Particular guidelines
 
